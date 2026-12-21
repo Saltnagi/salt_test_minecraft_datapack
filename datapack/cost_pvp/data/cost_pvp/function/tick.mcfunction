@@ -19,7 +19,8 @@ scoreboard players set @a cp_blue 0
 scoreboard players set @a cp_leave 0
 scoreboard players set @a cp_start 0
 scoreboard players set @a cp_menu 0
-# Remove dropped initial-kit items so the arena does not fill with clutter.
+# Remove dropped initial-kit items inside the arena only, so the arena does not
+# fill with clutter and normal play outside is unaffected.
 # Cost items are not tagged cp_kit, so they drop and remain as specified.
-kill @e[type=minecraft:item,nbt={Item:{components:{"minecraft:custom_data":{cp_kit:1b}}}}]
+execute in cost_pvp:arena run kill @e[type=minecraft:item,nbt={Item:{components:{"minecraft:custom_data":{cp_kit:1b}}}}]
 execute if score #phase cp_state matches 1 run function cost_pvp:game/tick
