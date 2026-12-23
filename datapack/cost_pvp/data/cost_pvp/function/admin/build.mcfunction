@@ -1,7 +1,7 @@
 # Build arena (64x64, floor y=63) and lobby (y=90) in cost_pvp:arena
 forceload add -32 -32 31 31
-worldborder center 0 0
-worldborder set 64
+execute in cost_pvp:arena run worldborder center 0 0
+execute in cost_pvp:arena run worldborder set 64
 fill -32 64 -32 -1 75 -1 minecraft:air
 fill -32 63 -32 -1 63 -1 minecraft:stone_bricks
 fill -32 64 0 -1 75 31 minecraft:air

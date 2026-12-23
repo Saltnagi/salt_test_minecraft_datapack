@@ -10,4 +10,4 @@ execute in cost_pvp:arena run gamerule advance_weather false
 execute in cost_pvp:arena run function cost_pvp:admin/build
 scoreboard players set #built cp_state 1
 tellraw @a {text:"[cost_pvp] セットアップ完了。/function cost_pvp:pb/enter_lobby でロビーへ移動できます。",color:"green"}
-tellraw @a {text:"ゲームルールは cost_pvp:arena ディメンション側にだけ設定しました。",color:"yellow"}
+tellraw @a {text:"注意: ゲームルールはアリーナ指定で設定しましたが、シングルプレイ（バニラ）では全ディメンション共通です。Spigotではワールドごとに分かれます。",color:"yellow"}
