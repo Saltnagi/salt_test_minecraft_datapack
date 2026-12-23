@@ -1,3 +1,4 @@
+# cost_pvp 設定コマンド
 tellraw @s {text:"=== cost_pvp 設定コマンド ===",color:"gold",bold:true}
 tellraw @s {text:"目標キル数: /scoreboard players set #target_kills cp_state 20",color:"white"}
 tellraw @s {text:"制限時間(秒): /scoreboard players set #time_limit_sec cp_state 900",color:"white"}
